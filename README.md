@@ -2,11 +2,13 @@
 
 A Streamlit app to explore and predict restaurant tips using a simple linear regression model on the `tips` dataset.
 
+## Live Demo
+
+- Deployed app: https://slr-prediction.streamlit.app/
+
 ## Preview
 
-![App Screenshot](docs/screenshot.png)
-
-_Add a screenshot of your deployed app at `docs/screenshot.png` (replace this path with your actual image if different)._ 
+![App Screenshot](deployed_pic.png)
 
 ## Features
 - Loads the classic `tips` dataset and shows a preview.
